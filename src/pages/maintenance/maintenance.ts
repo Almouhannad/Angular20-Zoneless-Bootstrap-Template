@@ -6,4 +6,4 @@ import { RouterLink } from '@angular/router';
 	imports: [RouterLink],
 	templateUrl: './maintenance.html',
 })
-export class MaintenanceComponent {}
+export class MaintenancePageComponent {}

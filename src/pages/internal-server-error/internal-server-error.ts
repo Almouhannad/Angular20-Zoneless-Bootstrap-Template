@@ -6,4 +6,4 @@ import { RouterLink } from '@angular/router';
 	imports: [RouterLink],
 	templateUrl: './internal-server-error.html',
 })
-export class InternalServerErrorComponent {}
+export class InternalServerErrorPageComponent {}

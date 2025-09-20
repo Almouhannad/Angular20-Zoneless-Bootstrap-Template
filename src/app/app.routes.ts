@@ -1,4 +1,4 @@
 import { Routes } from '@angular/router';
-import { NotFoundComponent } from '../pages/not-found/not-found';
+import { NotFoundPageComponent } from '../pages/not-found/not-found';
 
-export const routes: Routes = [{ path: '**', component: NotFoundComponent }];
+export const routes: Routes = [{ path: '**', component: NotFoundPageComponent }];
