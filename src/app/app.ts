@@ -1,8 +1,9 @@
 import { Component, signal } from '@angular/core';
+import { Shell } from '../shell/shell';
 
 @Component({
 	selector: 'app-root',
-	imports: [],
+	imports: [Shell],
 	templateUrl: './app.html',
 	styleUrl: './app.css',
 })

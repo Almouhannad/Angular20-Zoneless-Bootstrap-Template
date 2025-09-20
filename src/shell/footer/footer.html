@@ -1,0 +1,86 @@
+<footer class="bg-dark text-light pt-5 footer-shadow">
+	<div class="container">
+		<div class="row gy-4">
+			<div class="col-md-4">
+				<a
+					class="d-inline-flex align-items-center gap-2 text-decoration-none text-light mb-2"
+					routerLink="/"
+				>
+					<i class="bi bi-bootstrap-fill fs-4"></i>
+					<span class="fw-semibold">YourBrand</span>
+				</a>
+				<p class="text-secondary mt-2 mb-0">
+					Build delightful UIs with speed. Docs, components, and patterns that scale with your team.
+				</p>
+			</div>
+
+			<div class="col-6 col-md-2">
+				<h6 class="text-uppercase small fw-bold mb-3">Product</h6>
+				<ul class="list-unstyled">
+					<li>
+						<a routerLink="/features" class="link-secondary text-decoration-none">Features</a>
+					</li>
+					<li><a routerLink="/pricing" class="link-secondary text-decoration-none">Pricing</a></li>
+					<li>
+						<a routerLink="/changelog" class="link-secondary text-decoration-none">Changelog</a>
+					</li>
+					<li><a routerLink="/roadmap" class="link-secondary text-decoration-none">Roadmap</a></li>
+				</ul>
+			</div>
+
+			<div class="col-6 col-md-2">
+				<h6 class="text-uppercase small fw-bold mb-3">Company</h6>
+				<ul class="list-unstyled">
+					<li><a routerLink="/about" class="link-secondary text-decoration-none">About</a></li>
+					<li><a routerLink="/blog" class="link-secondary text-decoration-none">Blog</a></li>
+					<li><a routerLink="/careers" class="link-secondary text-decoration-none">Careers</a></li>
+					<li><a routerLink="/contact" class="link-secondary text-decoration-none">Contact</a></li>
+				</ul>
+			</div>
+
+			<div class="col-md-4">
+				<h6 class="text-uppercase small fw-bold mb-3">Stay in the loop</h6>
+				<form class="d-flex gap-2" (submit)="$event.preventDefault()">
+					<input
+						type="email"
+						class="form-control form-control-sm"
+						placeholder="Your email"
+						aria-label="Email address"
+					/>
+					<button class="btn btn-primary btn-sm rounded-pill px-3">Subscribe</button>
+				</form>
+
+				<div class="d-flex gap-3 mt-3">
+					<a href="#" aria-label="Twitter" class="text-secondary fs-5"
+						><i class="bi bi-twitter-x"></i
+					></a>
+					<a href="#" aria-label="GitHub" class="text-secondary fs-5"
+						><i class="bi bi-github"></i
+					></a>
+					<a href="#" aria-label="LinkedIn" class="text-secondary fs-5"
+						><i class="bi bi-linkedin"></i
+					></a>
+				</div>
+			</div>
+		</div>
+
+		<hr class="border-secondary-subtle my-4" />
+
+		<div
+			class="d-flex flex-column flex-sm-row justify-content-between align-items-center pb-4 small text-secondary"
+		>
+			<span>© {{ thisYear }} YourBrand. All rights reserved.</span>
+			<ul class="list-inline mb-0">
+				<li class="list-inline-item">
+					<a routerLink="/privacy" class="link-secondary text-decoration-none">Privacy</a>
+				</li>
+				<li class="list-inline-item ms-3">
+					<a routerLink="/terms" class="link-secondary text-decoration-none">Terms</a>
+				</li>
+				<li class="list-inline-item ms-3">
+					<a routerLink="/status" class="link-secondary text-decoration-none">Status</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+</footer>

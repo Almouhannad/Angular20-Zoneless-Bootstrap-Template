@@ -1,0 +1,50 @@
+<header>
+	<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm header-blur">
+		<div class="container">
+			<a class="navbar-brand d-flex align-items-center gap-2" routerLink="/">
+				<span class="fw-semibold">Name</span>
+			</a>
+
+			<button
+				class="navbar-toggler"
+				type="button"
+				data-bs-toggle="collapse"
+				data-bs-target="#mainNav"
+				aria-controls="mainNav"
+				aria-expanded="false"
+				aria-label="Toggle navigation"
+			>
+				<span class="navbar-toggler-icon"></span>
+			</button>
+
+			<div class="collapse navbar-collapse" id="mainNav">
+				<ul class="navbar-nav ms-auto align-items-lg-center">
+					<li class="nav-item">
+						<a
+							routerLink="/"
+							routerLinkActive="active"
+							[routerLinkActiveOptions]="{ exact: true }"
+							class="nav-link"
+							>Home</a
+						>
+					</li>
+					<li class="nav-item">
+						<a routerLink="/features" routerLinkActive="active" class="nav-link">Features</a>
+					</li>
+					<li class="nav-item">
+						<a routerLink="/pricing" routerLinkActive="active" class="nav-link">Pricing</a>
+					</li>
+					<li class="nav-item">
+						<a routerLink="/about" routerLinkActive="active" class="nav-link">About</a>
+					</li>
+
+					<li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+						<a routerLink="/get-started" class="btn btn-primary btn-sm rounded-pill px-3">
+							Get started
+						</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+</header>
