@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+.tmp/
+.cache/
+.angular/
+.git/
+.vscode/
+.idea/
+**/*.log
+Dockerfile*
+docker-compose*.yml
+README.md
+.gitignore
+.dockerignore
+.editorconfig
+folder-structure.md

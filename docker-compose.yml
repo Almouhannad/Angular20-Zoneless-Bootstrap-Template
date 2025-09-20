@@ -1,0 +1,31 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - '4200:4200'
+    environment:
+      # Improves file change detection for Angular/Chokidar inside containers on Windows
+      - CHOKIDAR_USEPOLLING=true
+      - CHOKIDAR_INTERVAL=200
+      - NG_CLI_ANALYTICS=false
+    develop:
+      watch:
+        # Sync source changes instantly into the container
+        - action: sync
+          path: .
+          target: /app
+          ignore:
+            - node_modules/
+            - dist/
+            - .git/
+            - .angular/
+            - .vscode/
+            - .idea/
+            - '**/*.log'
+        # If dependencies change, rebuild the image automatically
+        - action: rebuild
+          path: package.json
+        - action: rebuild
+          path: package-lock.json
